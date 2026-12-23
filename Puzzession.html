@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel= "stylesheet" href = "https://fonts.googleapis.com/css?family=Redaction 35">
+	<link rel = "stylesheet" href = "Styles.css">
+</head>
+<body>
+
+<section class = "top">
+	<page><a href="index.html">Home</a></page>
+	<page><a href="About.html">About</a></page>
+	<page><a href="Cassidy Demir - Resume.pdf">Resume</a></page>
+	<page><a href="Contact.html">Contact</a></page>
+</section>
+
+<div>
+	<h1>Puzzession</h1>
+	<h2>Sole Programmer, Systems Designer, Level Designer</h2>
+	<h3>Developed by a team of 4 in Java</h3>
+</div>
+
+<div class = "game">
+	<div class = "text">
+		Puzzession is a short puzzle game where the player takes control of a ghost and helps two wanderers make their way through the infamous Puzzle Tower. It was made for the FSU Jam 2025.<br>
+		<br>
+		<h2>Contributions</h2>
+			<ul>
+			<li>Pitched and designed initial concepts for a puzzle game based on possessing humans to interact with certain objects.</li>
+			<li>Designed 9 unique level layouts.</li>
+			<li>Wrote all scripts in Java.</li>
+			</ul>
+			<div class = "two">
+				<div class = "text">
+				Systems designed:
+				<ul>
+				<li>Core/puzzle mechanics</li>
+				<li>Player input</li>
+				<li>Fading mechanic</li>
+				<li>Possession mechanic</li>
+				<li>Ghost/human exclusive mechanics</li>
+				</ul>
+				</div>
+				<div class = "text">
+				Features programmed:
+				<ul>
+				<li>Player input</li>
+				<li>Grid movement</li>
+				<li>Fading</li>
+				<li>Possession</li>
+				<li>Puzzle objects</li>
+				</ul>
+				</div>
+			</div>
+		<h2>Unique System Details</h2>
+		<h3>Fading</h3>
+		As a ghost, the player character is able to "fade", allowing them to move through walls and other objects. This makes the ghost distinct from the human, as it's able to reach areas that are blocked off by walls. Within the code, fading is a simple boolean check that allows the player to ignore the collision of walls and objects. It also lowers the ghost sprite's opacity, creating a visual indicator for the player.
+		<br>
+		<br>
+		<h3>Possession</h3>
+		Several of the levels feature a human that the player can possess, taking control of them. The human is distinct from the ghost because they can enter lit up areas around lightbulbs. This creates scenarios where the player must possess a human in order to reach an area that's blocked off to the ghost. Within the code, possession causes the ghost sprite to disappear, checks off a boolean, and changes player input to control the possessed human instead.
+		<br>
+		<br>
+		<h2>In-Progress Pictures</h2>
+		<div class = "two">
+			<img src = "Images/puzzessionConcept.png" alt = "Concept art">
+			<img src = "Images/puzzessionProgress.png" alt = "Progress screenshot">
+		</div>
+	</div>
+	<div class = "icons">
+		<img src = "Images/itchLogo.png" alt = "Itch.io logo" usemap = "#itchMap">
+		<img src = "Images/githubLogo.png" alt = "Github logo" usemap = "#githubMap">
+	</div>
+	<div class = "squareImg">
+		<img src = "Images/puzz1.png" alt = "Screenshot of Puzzession gameplay">
+	</div>
+	<div class = "squareImg">
+		<img src = "Images/puzz2.png" alt = "Screenshot of Puzzession gameplay">
+	</div>
+	<div class = "squareImg">
+		<img src = "Images/puzz3.png" alt = "Screenshot of Puzzession gameplay">
+	</div>
+</div>
+
+<map name = "itchMap">
+	<area shape = "default" alt = "Itch.io link" href = "https://spacejackk.itch.io/puzzession">
+</map>
+
+<map name = "githubMap">
+	<area shape = "default" alt = "Github link" href = "https://github.com/spacejackk/Puzzession">
+</map>
+
+</body>
+</html>

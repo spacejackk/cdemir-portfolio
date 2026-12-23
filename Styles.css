@@ -1,0 +1,238 @@
+body{
+	font-family: "Redaction 35", serif;
+	margin: 0px;
+	text-align: center;
+	background: url("Images/paper.png") left top no-repeat;
+	background-size: cover;
+}
+
+div{
+	margin: 30px auto 30px;
+	padding: 20px;
+	width: fit-content;
+	background-image: linear-gradient(to bottom right, #d6e4ff, #a6bae0);
+	border-radius: 25px;
+	border-style: inset;
+}
+
+h1{
+	font-size: 100px;
+	margin: 0px auto 0px;
+}
+
+h2{
+	font-size: 50px;
+	margin: 0px auto 0px;
+}
+
+h3{
+	font-size: 40px;
+	margin: 0px auto 0px;
+}
+
+h4{
+	font-size: 20px;
+	margin: 10px auto 0px;
+}
+
+p{
+	font-size: 30px;
+	margin: 0px 100px 0px;
+	text-align: center;
+}
+
+img{
+	border-radius: 8px;
+}
+
+ul{
+	list-style-type: disc;
+	list-style-position: inside;
+	text-align: left;
+	margin: 0px auto 0px;
+}
+
+.top{
+	list-style-type: none;
+	font-size: 30px;
+	background-color: #333333;
+	display: flex;
+	position: sticky;
+	top: 0px;
+}
+
+.top page a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+.top page a:hover {
+  background-color: #111111;
+}
+
+.text{
+	font-size: 30px;
+	margin: 0px 50px 0px;
+	text-align: center;
+}
+
+.gallery{
+	display: grid;
+	margin: 0px auto 0px;
+	grid-template-columns: repeat(3, 1fr);
+	background-image: none;
+	border-style: none;
+}
+
+.gallery div.item{
+	
+}
+
+.gallery img {
+	width: 400px;
+	height: 400px;
+	background-image: none;
+	border-style: none;
+}
+
+.gallery div.item div.name {
+	font-size: 40px;
+	margin: 10px auto 10px;
+	padding: 0px;
+	text-align: center;
+	background-image: none;
+	border-style: none;
+}
+
+.gallery div.item div.desc {
+	font-size: 20px;
+	margin: 0px auto 0px;
+	padding: 0px;
+	text-align: center;
+	background-image: none;
+	border-style: none;
+}
+
+.lang{
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	place-items: center;
+}
+
+.lang img{
+	width: 150px;
+	height: 150px;
+	margin: 0px 20px 0px;
+	background-image: none;
+	border-style: none;
+}
+
+.contact{
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	place-items: center;
+}
+
+.contact img{
+	width: 150px;
+	height: 150px;
+	margin: 0px 20px 0px;
+	background-image: none;
+	border-style: none;
+}
+
+.game{
+	display: grid;
+	grid-template-columns: auto 600px;
+	background-image: none;
+	border-style: none;
+}
+
+.game div.text{
+	grid-row: 1 / span 6;
+	font-size: 30px;
+	margin: 0px auto 0px;
+	text-align: center;
+}
+
+.game div.icons{
+	display: inline-grid;
+	grid-template-columns: repeat(2, 1fr);
+	place-items: center;
+}
+
+.game div.icons img{
+	width: 150px;
+	height: 150px;
+	margin: 0px 20px 0px;
+}
+
+.game div.squareImg img{
+	width: 400px;
+	height: 400px;
+}
+
+.game div.wideImg img{
+	width: 400px;
+	height: 225px;
+}
+
+.game div.midImg img{
+	width: 400px;
+	height: 299px;
+}
+
+.game iframe{
+	width: 400px;
+	height: 225px;
+}
+
+.two{
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	margin: 0px auto 0px;
+	background-image: none;
+	border-style: none;
+}
+
+.two div.text{
+	font-size: 30px;
+	margin: 0px auto 0px;
+	text-align: center;
+	background-image: none;
+	border-style: none;
+}
+
+.two img{
+	width: 400px;
+	height: 400px;
+	margin: 0px 20px 0px;
+	background-image: none;
+	border-style: none;
+}
+
+.two div.tallImg{
+	background-image: none;
+	border-style: none;
+}
+
+.two div.tallImg img{
+	width: 400px;
+	height: 532px;
+}
+
+.one{
+	margin: 0px auto 0px;
+	background-image: none;
+	border-style: none;
+}
+
+.one img{
+	width: 657px;
+	height: 400px;
+	margin: 0px 20px 0px;
+	background-image: none;
+	border-style: none;
+}

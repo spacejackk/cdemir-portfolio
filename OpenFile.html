@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel= "stylesheet" href = "https://fonts.googleapis.com/css?family=Redaction 35">
+	<link rel = "stylesheet" href = "Styles.css">
+</head>
+<body>
+
+<section class = "top">
+	<page><a href="index.html">Home</a></page>
+	<page><a href="About.html">About</a></page>
+	<page><a href="Cassidy Demir - Resume.pdf">Resume</a></page>
+	<page><a href="Contact.html">Contact</a></page>
+</section>
+
+<div>
+	<h1>Open File!</h1>
+	<h2>Solo Project</h2>
+	<h3>Developed with C# in Unity</h3>
+</div>
+
+<div class = "game">
+	<div class = "text">
+		Open File! is a local two-player game inspired by tactical RPGs. It's heavily based on the rules of chess, exploring them in the context of a different genre.
+		<br>
+		<br>
+		<h2>Contributions</h2>
+			<ul>
+			<li>Designed initial concepts for a game of chess that uses a tactical RPG battle system.</li>
+			<li>Wrote all scripts in C#.</li>
+			<li>Created all in-game assets except the font.</li>
+			<li>Composed all in-game music.</li>
+			</ul>
+			<div class = "two">
+				<div class = "text">
+				Systems designed:
+				<ul>
+				<li>Core tactical RPG mechanics</li>
+				<li>Player input</li>
+				<li>Piece abilities</li>
+				<li>Check mechanic</li>
+				</ul>
+				</div>
+				<div class = "text">
+				Features programmed:
+				<ul>
+				<li>Player input</li>
+				<li>Menus</li>
+				<li>Piece movement</li>
+				<li>Piece abilities</li>
+				<li>Checking</li>
+				</ul>
+				</div>
+			</div>
+		<h2>Unique System Details</h2>
+		<h3>Piece movement</h3>
+		All of the pieces retain their movement rules from the actual game of chess. The only exceptions are the pawn and the king, who can both move in the 3x3 area directly surrounding them. This is to make the gameplay slightly less restrictive, as the original movement abilities of the pawn and the king would be difficult to integrate into a tactical RPG style game. Within the code, visual indicators spawn in the corresponding tiles when the player is attempting to move a piece. This indicator is what dictates whether a piece is able to move to a certain tile or not.
+		<br>
+		<br>
+		<h3>Piece abilties</h3>
+		There are three types of piece abilities: attacking, buffing/debuffing, and healing. The vast majority of the abilities are attacking, with only knights being able to buff/debuff and only bishops being able to heal. The affecting areas of each ability are also based on the original movement of their corresponding piece. Each ability affects all of the pieces in its range, including those of the same team. Similar to the piece movement, the code uses visual indicators to check which pieces are hit by an ability.
+		<br>
+		<br>
+		<h3>Checking</h3>
+		Because the turn order has the attacking phase after the movement phase, there needed to be a mechanic in place to give a player the opportunity to properly defend their king. For this reason, when a player moves into a position from where they can attack the opposing king, their attack phase is skipped and their turn is ended early. In addition, that particular attacking piece becomes "vulnerable", meaning that it'll be defeated in one hit. If the defending player doesn't hit the vulnerable piece during their next turn, then the attacking player's next movement phase will be skipped and they will be prompted to defeat the opposing king, granting them the win. Within the code, every piece has an array of grid tiles that correspond to all of the tiles that it can hit with one of its attacking abilities. If the game detects the opposing king in one of these tiles directly after the piece is moved, it triggers a cut-in to slide in and out of frame before ending the player's turn early. It also checks off the "vulnerable" boolean for that specific piece until that player's next turn.
+		<br>
+		<br>
+		<h2>In-Progress Pictures</h2>
+		<div class = "two">
+			<img src = "Images/openFileConcept1.png" alt = "Concept art">
+			<img src = "Images/openFileConcept2.png" alt = "Concept art">
+		</div>
+	</div>
+	<div class = "icons">
+		<img src = "Images/itchLogo.png" alt = "Itch.io logo" usemap = "#itchMap">
+		<img src = "Images/githubLogo.png" alt = "Github logo" usemap = "#githubMap">
+	</div>
+	<div class = "wideImg">
+		<img src = "Images/openFile1.png" alt = "Screenshot of Open File! gameplay">
+	</div>
+	<div class = "wideImg">
+		<img src = "Images/openFile2.png" alt = "Screenshot of Open File! gameplay">
+	</div>
+	<div class = "wideImg">
+		<img src = "Images/openFile3.png" alt = "Screenshot of Open File! gameplay">
+	</div>
+	<div class = "wideImg">
+		<img src = "Images/openFile4.png" alt = "Screenshot of Open File! gameplay">
+	</div>
+</div>
+
+<map name = "itchMap">
+	<area shape = "default" alt = "Itch.io link" href = "https://spacejackk.itch.io/open-file">
+</map>
+
+<map name = "githubMap">
+	<area shape = "default" alt = "Github link" href = "https://github.com/spacejackk/Open-File">
+</map>
+
+</body>
+</html>

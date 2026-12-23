@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<link rel= "stylesheet" href = "https://fonts.googleapis.com/css?family=Redaction 35">
+	<link rel = "stylesheet" href = "Styles.css">
+</head>
+<body>
+
+<section class = "top">
+	<page><a href="index.html">Home</a></page>
+	<page><a href="About.html">About</a></page>
+	<page><a href="Cassidy Demir - Resume.pdf">Resume</a></page>
+	<page><a href="Contact.html">Contact</a></page>
+</section>
+
+<div>
+	<h1>Puzzle Push</h1>
+	<h2>Solo Project</h2>
+	<h3>Developed with C# in Unity</h3>
+</div>
+
+<div class = "game">
+	<div class = "text">
+		Puzzle Push is a small puzzle game where you use bullets to push blocks and escort your second player to the goal.
+		<br>
+		<br>
+		<h2>Contributions</h2>
+			<ul>
+			<li>Designed initial concepts for a puzzle game that uses a long-range method of block pushing.</li>
+			<li>Designed 10 unique level layouts.</li>
+			<li>Wrote all scripts in C#.</li>
+			<li>Created all in-game assets except the font.</li>
+			<li>Composed all in-game music.</li>
+			</ul>
+			<div class = "two">
+				<div class = "text">
+				Systems designed:
+				<ul>
+				<li>Core puzzle mechanics</li>
+				<li>Player input</li>
+				<li>Bullet/block pushing mechanic</li>
+				<li>Block types</li>
+				</ul>
+				</div>
+				<div class = "text">
+				Features programmed:
+				<ul>
+				<li>Player input</li>
+				<li>Grid movement</li>
+				<li>Block pushing</li>
+				<li>Block types</li>
+				</ul>
+				</div>
+			</div>
+		<h2>Unique System Details</h2>
+		<h3>Bullets/Block Pushing</h3>
+		The main concept for this game was a puzzle game where the player has to push blocks from a distance, allowing for situations in which one block prevents the player from reaching a second block behind it. This is done by having blocks be pushed by a bullet that the player fires. Within the code, bullets are despawned once they make contact with a block, triggering a check to see if it can be moved in that specific direction.
+		<br>
+		<br>
+		<h3>Block Types</h3>
+		In the game, there are several different types of blocks: black blocks, gray blocks, and blue blocks. Black blocks can't be moved, gray blocks can be moved, and blue blocks let bullets pass through them. The combination of these three types of blocks can create much more complex levels. The blue blocks in particular allow for a way to trap the player at the edges of the screen, limiting their ability to hit certain blocks. Within the code, each type of block is their own gameobject prefab, allowing the scripts to check how it should behave.
+		<br>
+		<br>
+		<h2>In-Progress Pictures</h2>
+		<div class = "one">
+			<img src = "Images/PuzzlePushConcept.png" alt = "Concept art">
+		</div>
+	</div>
+	<div class = "icons">
+		<img src = "Images/itchLogo.png" alt = "Itch.io logo" usemap = "#itchMap">
+		<img src = "Images/githubLogo.png" alt = "Github logo" usemap = "#githubMap">
+	</div>
+	<div class = "midImg">
+		<img src = "Images/puzzlePush1.png" alt = "Screenshot of Puzzle Push gameplay">
+	</div>
+	<div class = "midImg">
+		<img src = "Images/puzzlePush2.png" alt = "Screenshot of Puzzle Push gameplay">
+	</div>
+	<div class = "midImg">
+		<img src = "Images/puzzlePush3.png" alt = "Screenshot of Puzzle Push gameplay">
+	</div>
+</div>
+
+<map name = "itchMap">
+	<area shape = "default" alt = "Itch.io link" href = "https://spacejackk.itch.io/puzzle-push">
+</map>
+
+<map name = "githubMap">
+	<area shape = "default" alt = "Github link" href = "https://github.com/spacejackk/Puzzle-Push">
+</map>
+
+</body>
+</html>
